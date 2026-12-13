@@ -1,3 +1,4 @@
 {
-    "files": ["pslice.py"]
+    "files": ["pslice.py", "lib/plistnode.py", "lib/model.py", "lib/delegates.py",
+              "lib/window.py", "lib/theme.py", "lib/icons.py", "tests/test_model.py"]
 }

@@ -1,0 +1,55 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "PSlice",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/pslice.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "PSlice: open example (XML)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/pslice.py",
+            "args": ["examples/Info.plist"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "PSlice: open example (binary)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/pslice.py",
+            "args": ["examples/Settings-binary.plist"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "PSlice: current .plist file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/pslice.py",
+            "args": ["${file}"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "unittest",
+            "args": ["discover", "-s", "tests", "-t", ".", "-v"],
+            "cwd": "${workspaceFolder}",
+            "env": { "QT_QPA_PLATFORM": "offscreen" },
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ]
+}
